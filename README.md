@@ -23,8 +23,6 @@
 
 I work on **AI perception safety**: making vision and vision-language models fail visibly, not silently. I study how they break when their input is damaged, shifted or incomplete, and how to make them recognise when they cannot see clearly, so they stop or ask for help instead of guessing.
 
-Research intern at the CVPR Unit, **ISI Kolkata** (with the University of Salford, UK) · Research assistant at **UT Austin's AI & Global Development Lab** · Research collaborator with **Tezpur University & UW–Madison**.
-
 *(See my pinned repositories below for active and published work.)*
 
 </td>
