@@ -4,7 +4,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001F3F,100:0074D9&height=300&section=header&text=Latchan%20Chhetri&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Perception%20Safety%20-%20Vision%20and%20Vision-Language%20Models&descAlignY=60" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001F3F,100:0074D9&height=300&section=header&text=Latchan%20Chhetri&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Perception%20Safety&descAlignY=60" />
 </p>
 
 <p align="center">
