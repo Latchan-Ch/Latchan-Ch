@@ -19,7 +19,7 @@
 <tr>
 <td width="60%">
 
-**Co-Founder @ [Evineura](https://evineura.github.io/)** · Test & Guard Lead
+**Co-Founder @ [Evineura](https://evineura.in)** · Test & Guard Lead
 
 I work on **AI perception safety**: making vision and vision-language models fail visibly, not silently. I study how they break when their input is damaged, shifted or incomplete, and how to make them recognise when they cannot see clearly, so they stop or ask for help instead of guessing.
 
