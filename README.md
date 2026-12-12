@@ -48,6 +48,6 @@ I work on **AI perception safety**: making vision and vision-language models fai
 **Personal Portfolio:** [latchan-ch.github.io](https://latchan-ch.github.io/)
 
 
-**Research Lab:** [evineura.github.io](https://evineura.github.io/)
+**Research Lab:** [evineura.in](https://evineura.in)
 
 ---
